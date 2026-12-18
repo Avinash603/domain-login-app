@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Domain Login",
+    "slug": "domain-login",
+    "scheme": "domainlogin",
+    "version": "1.0.0",
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-web-browser",
+      "expo-status-bar"
+    ]
+  }
+}
